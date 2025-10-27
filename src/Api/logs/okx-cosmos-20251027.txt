@@ -1,0 +1,14 @@
+2025-10-27 08:39:33.929 +07:00 [INF] Applying database migrations...
+2025-10-27 08:39:34.626 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-27 08:39:35.058 +07:00 [INF] Database migrations applied successfully
+2025-10-27 08:39:35.497 +07:00 [INF] Alert Scanner Hosted Service started
+2025-10-27 08:39:35.799 +07:00 [INF] Refresh token cleanup service started
+2025-10-27 08:39:35.965 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2025-10-27 08:39:35.971 +07:00 [WRN] Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-27 08:55:05.988 +07:00 [INF] User admin registered successfully
+2025-10-27 08:55:16.142 +07:00 [INF] User trader registered successfully
+2025-10-27 08:55:26.228 +07:00 [INF] User viewer registered successfully
+2025-10-27 08:55:37.519 +07:00 [INF] User admin@okx.com logged in successfully
+2025-10-27 08:55:37.564 +07:00 [INF] Token validated for user 1
+2025-10-27 09:25:41.212 +07:00 [INF] User admin@okx.com logged in successfully
+2025-10-27 09:51:59.101 +07:00 [INF] User admin@okx.com logged in successfully

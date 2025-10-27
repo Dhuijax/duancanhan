@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\duancanhan\\src\\Api\\obj\\Release\\net8.0\\scopedcss\\projectbundle\\OKX.Cosmos.Api.bundle.scp.css",
+      "PackagePath": "staticwebassets\\OKX.Cosmos.Api.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\duancanhan\\src\\Api\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\duancanhan\\src\\Api\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\duancanhan\\src\\Api\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\duancanhan\\src\\Api\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.OKX.Cosmos.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.OKX.Cosmos.Api.props",
+      "PackagePath": "build\\OKX.Cosmos.Api.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.OKX.Cosmos.Api.props",
+      "PackagePath": "buildMultiTargeting\\OKX.Cosmos.Api.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.OKX.Cosmos.Api.props",
+      "PackagePath": "buildTransitive\\OKX.Cosmos.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

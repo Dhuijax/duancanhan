@@ -1,0 +1,1395 @@
+2025-10-09 17:29:38.411 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:29:38.442 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:29:38.444 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:29:39.447 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:29:39.456 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:29:39.459 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:29:40.292 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:29:40.293 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:29:40.599 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:29:41.744 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:29:42.320 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:29:42.584 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:29:42.947 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:29:43.209 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:29:43.745 +07:00 [INF] Password changed for user 3
+2025-10-09 17:29:44.001 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:29:44.273 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:29:44.533 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:29:44.578 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:29:44.842 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:29:45.121 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:29:45.381 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:29:45.392 +07:00 [INF] Profile updated for user 6
+2025-10-09 17:29:45.659 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:29:45.921 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:29:45.928 +07:00 [INF] Profile retrieved for user 7
+2025-10-09 17:29:46.198 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:29:46.456 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:29:46.462 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:29:46.462 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:29:46.463 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:29:46.465 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:29:46.465 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:30:18.432 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:18.469 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:18.471 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:19.273 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:30:19.281 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:30:19.285 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:30:19.436 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:30:19.438 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:30:19.705 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:30:20.208 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:30:20.272 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:20.272 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:20.273 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:20.275 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:30:20.276 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:30:50.902 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:50.936 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:50.936 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:30:51.706 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:30:51.716 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:30:51.720 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:30:51.878 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:30:51.880 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:30:52.144 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:30:52.708 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:30:52.999 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:30:53.275 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:30:53.637 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:30:53.902 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:30:54.446 +07:00 [INF] Password changed for user 12
+2025-10-09 17:30:54.710 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:30:54.982 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:30:55.238 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:30:55.313 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:30:55.667 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:30:55.943 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:30:56.219 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:30:56.235 +07:00 [INF] Profile updated for user 15
+2025-10-09 17:30:56.501 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:30:56.768 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:30:56.774 +07:00 [INF] Profile retrieved for user 16
+2025-10-09 17:30:57.044 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:30:57.304 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:30:57.310 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:57.310 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:57.312 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:30:57.315 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:30:57.315 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:31:41.427 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:31:41.464 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:31:41.465 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:31:42.353 +07:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:31:42.361 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:31:42.368 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:31:42.597 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:31:42.601 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:31:42.913 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:31:43.529 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:31:43.835 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:31:44.125 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:31:44.512 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:31:44.786 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:31:45.316 +07:00 [INF] Password changed for user 20
+2025-10-09 17:31:45.573 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:31:45.846 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:31:46.103 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:31:46.154 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:31:46.431 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:31:46.720 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:31:46.981 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:31:46.997 +07:00 [INF] Profile updated for user 23
+2025-10-09 17:31:47.263 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:31:47.525 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:31:47.531 +07:00 [INF] Profile retrieved for user 24
+2025-10-09 17:31:47.794 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:31:48.054 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:31:48.061 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:31:48.061 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:31:48.062 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:31:48.065 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:31:48.068 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:32:33.176 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:32:33.211 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:32:33.211 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:32:33.988 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:32:33.996 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:32:33.999 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:32:34.121 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:32:34.123 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:32:34.353 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:32:34.904 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:32:35.193 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:32:35.451 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:32:35.809 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:32:36.065 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:32:36.587 +07:00 [INF] Password changed for user 28
+2025-10-09 17:32:36.843 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:32:37.107 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:32:37.369 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:32:37.419 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:32:37.687 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:32:37.966 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:32:38.230 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:32:38.243 +07:00 [INF] Profile updated for user 31
+2025-10-09 17:32:38.508 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:32:38.759 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:32:38.764 +07:00 [INF] Profile retrieved for user 32
+2025-10-09 17:32:39.023 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:32:39.300 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:32:39.305 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:32:39.305 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:32:39.306 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:32:39.307 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:32:39.307 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:34:55.971 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:34:56.033 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:34:56.034 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:34:56.900 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:34:56.911 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:34:56.916 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:34:57.171 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:34:57.173 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:34:57.575 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:34:58.183 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:34:58.538 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:34:58.728 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:34:58.728 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:34:58.730 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:34:58.734 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:34:58.734 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:35:14.406 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:35:14.439 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:35:14.440 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:35:15.231 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:35:15.241 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:35:15.245 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:35:15.401 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:35:15.403 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:35:15.649 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:35:16.149 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:35:16.458 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:35:16.577 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:35:16.577 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:35:16.578 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:35:16.580 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:35:16.580 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:36:45.450 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:36:45.483 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:36:45.484 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:36:46.329 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:36:46.342 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:36:46.347 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:36:46.500 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:36:46.502 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:36:46.762 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:36:47.593 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:36:48.098 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:36:48.253 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:36:48.253 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:36:48.255 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:36:48.257 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:36:48.258 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:50.144 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:41:50.184 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:41:50.184 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:41:50.830 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:41:50.982 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:41:51.039 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:41:51.042 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:41:51.058 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:41:51.058 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:41:51.115 +07:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:41:51.125 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:41:51.129 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:41:51.145 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:41:51.218 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:41:51.219 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:41:51.257 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:41:51.258 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:41:51.545 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:41:51.545 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:41:51.545 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:41:51.586 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:41:51.673 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:41:51.813 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:41:51.844 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=USDT
+2025-10-09 17:41:51.864 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:41:51.884 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:41:51.912 +07:00 [INF] Retrieved 0 markets with filters: base=BTC, quote=null
+2025-10-09 17:41:51.947 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:41:51.975 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:41:52.008 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:41:52.023 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:41:52.038 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.038 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.041 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.044 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:52.044 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:52.063 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:41:52.435 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:41:52.450 +07:00 [INF] User contracttest registered successfully
+2025-10-09 17:41:52.491 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.491 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.492 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:52.493 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:52.495 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:52.761 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:41:53.027 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:41:53.350 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:41:53.611 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:41:54.144 +07:00 [INF] Password changed for user 40
+2025-10-09 17:41:54.414 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:41:54.704 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:41:54.993 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:41:55.039 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:41:55.333 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:41:55.612 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:41:55.891 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:41:55.908 +07:00 [INF] Profile updated for user 43
+2025-10-09 17:41:56.128 +07:00 [INF] User signalrtest registered successfully
+2025-10-09 17:41:56.190 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:41:56.408 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:41:56.459 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:41:56.466 +07:00 [INF] Profile retrieved for user 45
+2025-10-09 17:41:56.730 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:41:56.989 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:41:56.991 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:56.991 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:56.991 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:41:56.991 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:41:56.992 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:00.791 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:05.166 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:09.540 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:13.889 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:18.251 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:22.357 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:22.357 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:22.357 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:22.357 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:22.357 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:38.896 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:42:38.927 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:42:38.927 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:42:39.611 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:42:39.766 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:42:39.815 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:42:39.818 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:42:39.829 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:42:39.829 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:42:39.921 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:42:39.933 +07:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:42:39.941 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:42:39.942 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:42:39.959 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:42:39.959 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:42:39.976 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:42:39.976 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:42:40.111 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:42:40.111 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:42:40.111 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:42:40.111 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:42:40.209 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:42:40.320 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:42:40.343 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=USDT
+2025-10-09 17:42:40.368 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:42:40.392 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:42:40.415 +07:00 [INF] Retrieved 0 markets with filters: base=BTC, quote=null
+2025-10-09 17:42:40.469 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:42:40.508 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:42:40.560 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:42:40.589 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:42:40.599 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:40.599 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:40.603 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:40.614 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:40.615 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:40.640 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:42:41.120 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:42:41.137 +07:00 [INF] User contracttest registered successfully
+2025-10-09 17:42:41.163 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:41.163 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:41.163 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:41.163 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:41.163 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:41.440 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:42:41.708 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:42:42.042 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:42:42.337 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:42:42.924 +07:00 [INF] Password changed for user 50
+2025-10-09 17:42:43.198 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:42:43.489 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:42:43.754 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:42:43.774 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:42:44.035 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:42:44.329 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:42:44.594 +07:00 [INF] User signalrtest registered successfully
+2025-10-09 17:42:44.755 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:42:44.765 +07:00 [INF] Profile updated for user 53
+2025-10-09 17:42:44.874 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:45.029 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:42:45.285 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:42:45.290 +07:00 [INF] Profile retrieved for user 55
+2025-10-09 17:42:45.549 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:42:45.806 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:42:45.808 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:45.808 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:45.808 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:42:45.808 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:45.808 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:42:49.239 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:53.596 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:42:57.972 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:43:02.319 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:43:06.674 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:43:10.776 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:43:10.776 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:43:10.776 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:43:10.776 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:43:10.776 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:45:44.875 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:45:44.904 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:45:44.904 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:45:45.675 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:45:45.685 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:45:45.688 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:45:45.814 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:45:45.816 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:45:46.027 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:45:51.037 +07:00 [INF] User signalrtest registered successfully
+2025-10-09 17:45:51.547 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:45:55.944 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:46:00.377 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:46:04.850 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:46:09.314 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:46:13.665 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:46:19.013 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:46:19.013 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:46:19.014 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:46:19.016 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:46:19.016 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:02.519 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:02.548 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:02.548 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:03.304 +07:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:48:03.314 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:48:03.317 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:48:03.440 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:48:03.441 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:48:03.664 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:48:04.572 +07:00 [INF] User signalrtest registered successfully
+2025-10-09 17:48:05.070 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:09.543 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:13.645 +07:00 [ERR] Failed to invoke hub method 'JoinMarketGroup'.
+Microsoft.AspNetCore.SignalR.HubException: Invalid market symbol
+   at OKX.Cosmos.Shared.Hubs.MarketDataHub.JoinMarketGroup(String marketSymbol) in C:\duancanhan\src\Shared\Hubs\MarketDataHub.cs:line 14
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.ExecuteMethod(ObjectMethodExecutor methodExecutor, Hub hub, Object[] arguments)
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.<Invoke>g__ExecuteInvocation|18_0(DefaultHubDispatcher`1 dispatcher, ObjectMethodExecutor methodExecutor, THub hub, Object[] arguments, AsyncServiceScope scope, IHubActivator`1 hubActivator, HubConnectionContext connection, HubMethodInvocationMessage hubMethodInvocationMessage, Boolean isStreamCall)
+2025-10-09 17:48:13.932 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:18.385 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:22.826 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:27.189 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:32.501 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:32.501 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:32.502 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:32.503 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:32.503 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:48.604 +07:00 [WRN] The foreign key property 'Candle1h.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:48.641 +07:00 [WRN] The foreign key property 'Candle1m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:48.641 +07:00 [WRN] The foreign key property 'Candle5m.MarketId1' was created in shadow state because a conflicting property with the simple name 'MarketId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-10-09 17:48:49.143 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:48:49.259 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:48:49.260 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:48:49.294 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:48:49.335 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:48:49.335 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:48:49.342 +07:00 [ERR] Failed executing DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3), @p2='?' (DbType = DateTime), @p3='?' (Size = 3), @p4='?' (Size = 4), @p5='?' (Size = 6), @p6='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Markets" ("MarketId", "BaseAsset", "CreatedAt", "Exchange", "QuoteAsset", "Status", "Symbol")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-10-09 17:48:49.348 +07:00 [ERR] An exception occurred in the database while saving changes for context type 'OKX.Cosmos.Shared.Data.CosmosDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2025-10-09 17:48:49.349 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 19: 'FOREIGN KEY constraint failed'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 127
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:48:49.372 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:48:49.372 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:48:49.448 +07:00 [ERR] An error occurred seeding the test database
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ThrowAggregateUpdateConcurrencyException(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnly(Int32 commandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.Storage.NonRetryingExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.SeedTestData(CosmosDbContext context) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 61
+   at OKX.Cosmos.Tests.TestApplicationFactory`1.<>c.<ConfigureWebHost>b__0_1(IServiceCollection services) in C:\duancanhan\src\Tests\TestApplicationFactory.cs:line 44
+2025-10-09 17:48:49.461 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:48:49.461 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:48:49.461 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:48:49.475 +07:00 [INF] Alert Scanner Hosted Service started (disabled)
+2025-10-09 17:48:49.475 +07:00 [INF] Refresh token cleanup service started
+2025-10-09 17:48:49.543 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:48:49.550 +07:00 [WRN] Failed to determine the https port for redirect.
+2025-10-09 17:48:49.631 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:48:49.658 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=USDT
+2025-10-09 17:48:49.679 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:48:49.692 +07:00 [WRN] Market BTC-USDT not found
+2025-10-09 17:48:49.705 +07:00 [INF] Retrieved 0 markets with filters: base=BTC, quote=null
+2025-10-09 17:48:49.731 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:48:49.767 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:48:49.797 +07:00 [WRN] Market INVALID-SYMBOL not found
+2025-10-09 17:48:49.809 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:49.809 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:49.811 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:49.811 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:48:49.815 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:49.815 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:49.831 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-09 17:48:50.216 +07:00 [INF] User signalrtest registered successfully
+2025-10-09 17:48:50.286 +07:00 [INF] User testuser registered successfully
+2025-10-09 17:48:50.372 +07:00 [INF] User contracttest registered successfully
+2025-10-09 17:48:50.390 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:50.390 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:50.391 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:50.391 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:50.391 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:50.516 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:50.616 +07:00 [INF] User logoutuser registered successfully
+2025-10-09 17:48:50.881 +07:00 [INF] User logoutuser logged in successfully
+2025-10-09 17:48:51.191 +07:00 [INF] User passworduser registered successfully
+2025-10-09 17:48:51.445 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:48:51.970 +07:00 [INF] Password changed for user 63
+2025-10-09 17:48:52.230 +07:00 [INF] User passworduser logged in successfully
+2025-10-09 17:48:52.504 +07:00 [INF] User refreshuser registered successfully
+2025-10-09 17:48:52.770 +07:00 [INF] User refreshuser logged in successfully
+2025-10-09 17:48:52.797 +07:00 [INF] Token refreshed successfully
+2025-10-09 17:48:53.062 +07:00 [INF] User firstuser registered successfully
+2025-10-09 17:48:53.324 +07:00 [INF] User updateuser registered successfully
+2025-10-09 17:48:53.593 +07:00 [INF] User updateuser logged in successfully
+2025-10-09 17:48:53.604 +07:00 [INF] Profile updated for user 66
+2025-10-09 17:48:53.863 +07:00 [INF] User profileuser registered successfully
+2025-10-09 17:48:54.120 +07:00 [INF] User profileuser logged in successfully
+2025-10-09 17:48:54.125 +07:00 [INF] Profile retrieved for user 67
+2025-10-09 17:48:54.381 +07:00 [INF] User loginuser registered successfully
+2025-10-09 17:48:54.637 +07:00 [INF] User loginuser logged in successfully
+2025-10-09 17:48:54.639 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:54.639 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:54.639 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:48:54.639 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:54.639 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:48:54.960 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:48:59.075 +07:00 [ERR] Failed to invoke hub method 'JoinMarketGroup'.
+Microsoft.AspNetCore.SignalR.HubException: Invalid market symbol
+   at OKX.Cosmos.Shared.Hubs.MarketDataHub.JoinMarketGroup(String marketSymbol) in C:\duancanhan\src\Shared\Hubs\MarketDataHub.cs:line 14
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.ExecuteMethod(ObjectMethodExecutor methodExecutor, Hub hub, Object[] arguments)
+   at Microsoft.AspNetCore.SignalR.Internal.DefaultHubDispatcher`1.<Invoke>g__ExecuteInvocation|18_0(DefaultHubDispatcher`1 dispatcher, ObjectMethodExecutor methodExecutor, THub hub, Object[] arguments, AsyncServiceScope scope, IHubActivator`1 hubActivator, HubConnectionContext connection, HubMethodInvocationMessage hubMethodInvocationMessage, Boolean isStreamCall)
+2025-10-09 17:48:59.338 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:49:03.774 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:49:08.219 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:49:12.567 +07:00 [INF] User signalr-test@example.com logged in successfully
+2025-10-09 17:49:17.898 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:49:17.898 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:49:17.898 +07:00 [INF] Refresh token cleanup service is stopping
+2025-10-09 17:49:17.898 +07:00 [INF] Alert Scanner Hosted Service is stopping
+2025-10-09 17:49:17.898 +07:00 [INF] Alert Scanner Hosted Service is stopping

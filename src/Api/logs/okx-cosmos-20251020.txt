@@ -1,0 +1,271 @@
+2025-10-20 12:39:20.973 +07:00 [INF] Applying database migrations...
+2025-10-20 12:39:21.640 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 12:39:22.013 +07:00 [ERR] Failed to apply database migrations
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Migrations.PendingModelChangesWarning': The model for context 'CosmosDbContext' has pending changes. Add a new migration before updating the database. See https://aka.ms/efcore-docs-pending-changes. This exception can be suppressed or logged by passing event ID 'RelationalEventId.PendingModelChangesWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`1.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam arg)
+   at Microsoft.EntityFrameworkCore.Diagnostics.RelationalLoggerExtensions.PendingModelChangesWarning(IDiagnosticsLogger`1 diagnostics, Type contextType)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.ValidateMigrations(Boolean useTransaction, String targetMigration)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at OKX.Cosmos.Shared.Configuration.DatabaseConfigurationExtensions.ApplyDatabaseMigrationsAsync(IServiceProvider serviceProvider) in C:\duancanhan\src\Shared\Configuration\DatabaseConfigurationExtensions.cs:line 169
+2025-10-20 12:39:48.738 +07:00 [INF] Applying database migrations...
+2025-10-20 12:39:49.188 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 12:39:49.505 +07:00 [ERR] Failed to apply database migrations
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Migrations.PendingModelChangesWarning': The model for context 'CosmosDbContext' has pending changes. Add a new migration before updating the database. See https://aka.ms/efcore-docs-pending-changes. This exception can be suppressed or logged by passing event ID 'RelationalEventId.PendingModelChangesWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`1.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam arg)
+   at Microsoft.EntityFrameworkCore.Diagnostics.RelationalLoggerExtensions.PendingModelChangesWarning(IDiagnosticsLogger`1 diagnostics, Type contextType)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.ValidateMigrations(Boolean useTransaction, String targetMigration)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at OKX.Cosmos.Shared.Configuration.DatabaseConfigurationExtensions.ApplyDatabaseMigrationsAsync(IServiceProvider serviceProvider) in C:\duancanhan\src\Shared\Configuration\DatabaseConfigurationExtensions.cs:line 169
+2025-10-20 12:40:01.756 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 12:40:13.788 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 12:40:14.398 +07:00 [WRN] The migration operation 'PRAGMA foreign_keys = 0;
+' from migration 'UpdateDatabase' cannot be executed in a transaction. If the app is terminated or an unrecoverable error occurs while this operation is being executed then the migration will be left in a partially applied state and would need to be reverted manually before it can be applied again. Create a separate migration that contains just this operation.
+2025-10-20 12:40:21.956 +07:00 [INF] Applying database migrations...
+2025-10-20 12:40:22.425 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 12:40:22.801 +07:00 [INF] Database migrations applied successfully
+2025-10-20 12:40:23.118 +07:00 [INF] Alert Scanner Hosted Service started
+2025-10-20 12:40:23.404 +07:00 [INF] Refresh token cleanup service started
+2025-10-20 12:40:23.576 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2025-10-20 12:40:23.580 +07:00 [WRN] Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-20 15:58:52.508 +07:00 [INF] Applying database migrations...
+2025-10-20 15:58:52.987 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 15:58:53.608 +07:00 [INF] Database migrations applied successfully
+2025-10-20 15:58:53.917 +07:00 [INF] Alert Scanner Hosted Service started
+2025-10-20 15:58:54.207 +07:00 [INF] Refresh token cleanup service started
+2025-10-20 15:58:54.520 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2025-10-20 15:58:54.526 +07:00 [WRN] Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-20 16:00:28.536 +07:00 [INF] Applying database migrations...
+2025-10-20 16:00:29.374 +07:00 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2025-10-20 16:00:29.805 +07:00 [INF] Database migrations applied successfully
+2025-10-20 16:00:29.971 +07:00 [INF] Alert Scanner Hosted Service started
+2025-10-20 16:00:30.252 +07:00 [INF] Refresh token cleanup service started
+2025-10-20 16:00:30.461 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2025-10-20 16:00:30.467 +07:00 [WRN] Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-20 16:00:40.784 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:00:40.814 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:00:51.796 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:00:51.803 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:00:53.280 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:00:53.291 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:01.816 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:01.831 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:04.148 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:04.185 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:11.876 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:11.882 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:21.921 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:21.994 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:32.193 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:32.196 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:42.217 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:42.221 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:01:52.243 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:01:52.247 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:02.273 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:02.276 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:12.294 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:12.298 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:22.330 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:22.337 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:32.364 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:32.367 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:42.399 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:42.410 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:02:52.426 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:02:52.434 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:02.462 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:02.465 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:11.121 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:11.125 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:21.149 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:21.155 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:31.178 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:31.181 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:41.354 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:41.381 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:03:51.414 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:03:51.418 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:01.444 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:01.449 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:11.492 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:11.526 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:21.557 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:21.561 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:31.597 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:31.644 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:41.675 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:41.680 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:04:51.700 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:04:51.708 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:01.732 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:01.736 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:11.761 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:11.767 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:21.793 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:21.799 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:31.911 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:32.051 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:42.257 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:42.262 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:05:52.274 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:05:52.278 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:02.308 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:02.328 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:12.369 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:12.430 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:22.626 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:22.768 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:33.079 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:33.095 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:43.318 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:44.798 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:06:54.885 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:06:54.963 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:05.166 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:05.214 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:15.300 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:15.308 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:25.349 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:25.367 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:35.448 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:35.501 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:45.568 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:45.598 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:07:55.644 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:07:55.656 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:05.702 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:05.744 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:15.779 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:15.785 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:25.839 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:25.848 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:35.983 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:35.995 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:46.015 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:46.025 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:08:56.096 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:08:56.102 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:06.133 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:06.139 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:16.160 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:16.164 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:26.179 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:26.258 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:36.438 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:36.443 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:46.461 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:46.467 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:09:56.488 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:09:56.494 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:06.509 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:06.514 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:16.525 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:16.529 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:26.541 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:26.547 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:36.572 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:36.578 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:46.592 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:46.595 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:10:56.607 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:10:56.611 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:06.625 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:06.628 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:16.641 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:16.645 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:26.668 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:26.685 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:36.736 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:36.758 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:46.951 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:47.088 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:11:57.141 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:11:57.249 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:07.297 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:07.301 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:17.331 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:17.346 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:27.384 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:27.401 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:37.463 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:37.473 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:47.499 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:47.513 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:12:57.568 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:12:57.581 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:07.617 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:07.646 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:17.693 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:17.716 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:27.759 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:27.764 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:37.775 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:37.781 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:47.810 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:47.813 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:13:57.827 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:13:57.832 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:07.842 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:07.847 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:17.858 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:17.861 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:27.877 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:27.881 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:37.892 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:37.896 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:47.909 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:47.915 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:14:57.943 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:14:57.949 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:07.959 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:07.963 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:17.975 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:17.978 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:27.994 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:28.001 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:38.025 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:38.028 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:48.038 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:48.042 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:15:58.059 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:15:58.062 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:08.076 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:08.079 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:18.096 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:18.100 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:18.200 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:18.208 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:28.117 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:28.122 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:38.142 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:38.147 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:48.160 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:48.162 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:16:58.175 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:16:58.179 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:17:08.191 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:17:08.199 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:18:56.229 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:18:56.281 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:19:25.687 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:19:26.467 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:28:55.843 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:28:55.850 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:30:31.104 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:30:31.109 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:35:52.613 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:35:52.853 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:50:27.405 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:50:27.417 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 16:51:57.335 +07:00 [INF] Total markets in database: 0
+2025-10-20 16:51:57.412 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 17:02:31.237 +07:00 [INF] Total markets in database: 0
+2025-10-20 17:02:31.241 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 17:13:24.700 +07:00 [INF] Total markets in database: 0
+2025-10-20 17:13:24.704 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 17:25:52.728 +07:00 [INF] Total markets in database: 0
+2025-10-20 17:25:52.734 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 17:29:24.508 +07:00 [INF] Total markets in database: 0
+2025-10-20 17:29:24.517 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null
+2025-10-20 17:54:00.643 +07:00 [INF] Total markets in database: 0
+2025-10-20 17:54:00.741 +07:00 [INF] Retrieved 0 markets with filters: base=null, quote=null

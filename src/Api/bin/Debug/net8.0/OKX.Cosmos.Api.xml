@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OKX.Cosmos.Api</name>
+    </assembly>
+    <members>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.GetAlerts">
+            <summary>
+            Get all alerts for the current user
+            </summary>
+            <returns>List of user's price alerts</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.GetAlert(System.Int32)">
+            <summary>
+            Get a specific alert by ID
+            </summary>
+            <param name="alertId">Alert ID</param>
+            <returns>Price alert details</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.CreateAlert(OKX.Cosmos.Shared.Services.CreateAlertRequest)">
+            <summary>
+            Create a new price alert
+            </summary>
+            <param name="request">Alert creation request</param>
+            <returns>Created alert details</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.UpdateAlert(System.Int32,OKX.Cosmos.Shared.Services.UpdateAlertRequest)">
+            <summary>
+            Update an existing price alert
+            </summary>
+            <param name="alertId">Alert ID</param>
+            <param name="request">Alert update request</param>
+            <returns>Updated alert details</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.DeleteAlert(System.Int32)">
+            <summary>
+            Delete a price alert
+            </summary>
+            <param name="alertId">Alert ID</param>
+            <returns>No content on success</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.TriggerAlert(System.Int32,OKX.Cosmos.Shared.Services.TriggerAlertRequest)">
+            <summary>
+            Manually trigger an alert for testing purposes
+            </summary>
+            <param name="alertId">Alert ID to trigger</param>
+            <param name="request">Trigger alert request</param>
+            <returns>No content on success</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AlertController.ScanAndTriggerAlerts">
+            <summary>
+            Scan and trigger alerts based on current market prices
+            </summary>
+            <returns>No content on success</returns>
+        </member>
+        <member name="T:OKX.Cosmos.Api.Controllers.AuthController">
+            <summary>
+            Authentication controller for user registration, login, and token management
+            </summary>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.Register(OKX.Cosmos.Shared.DTOs.RegisterRequest)">
+            <summary>
+            Register a new user account
+            </summary>
+            <param name="request">User registration data</param>
+            <returns>Authentication response with access token and user information</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.Login(OKX.Cosmos.Shared.DTOs.LoginRequest)">
+            <summary>
+            Authenticate user and generate access token
+            </summary>
+            <param name="request">User login credentials</param>
+            <returns>Authentication response with access token and user information</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.RefreshToken(OKX.Cosmos.Shared.DTOs.RefreshTokenRequest)">
+            <summary>
+            Refresh access token using refresh token
+            </summary>
+            <param name="request">Refresh token request</param>
+            <returns>New authentication response with refreshed tokens</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.Logout">
+            <summary>
+            Logout user and invalidate refresh token
+            </summary>
+            <returns>Success response</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.GetProfile">
+            <summary>
+            Get current user profile information
+            </summary>
+            <returns>User profile data</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.UpdateProfile(OKX.Cosmos.Shared.DTOs.UpdateProfileRequest)">
+            <summary>
+            Update current user profile information
+            </summary>
+            <param name="request">Updated profile data</param>
+            <returns>Updated user profile</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.ChangePassword(OKX.Cosmos.Shared.DTOs.ChangePasswordRequest)">
+            <summary>
+            Change user password
+            </summary>
+            <param name="request">Password change request with current and new password</param>
+            <returns>Success response</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.AuthController.ValidateToken">
+            <summary>
+            Validate access token
+            </summary>
+            <returns>Token validation result</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetMarkets(System.String,System.String,System.String,System.Nullable{System.Boolean})">
+            <summary>
+            Get list of available markets with optional filtering
+            </summary>
+            <param name="category">Filter by market category (spot, futures, options)</param>
+            <param name="baseCurrency">Filter by base currency</param>
+            <param name="quoteCurrency">Filter by quote currency</param>
+            <param name="isActive">Filter by active status</param>
+            <returns>List of markets</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetMarket(System.String)">
+            <summary>
+            Get detailed information for a specific market
+            </summary>
+            <param name="symbol">Market symbol (e.g., BTC-USDT)</param>
+            <returns>Market details with current statistics</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetMarketStats(System.String)">
+            <summary>
+            Get market statistics for a specific market
+            </summary>
+            <param name="symbol">Market symbol (e.g., BTC-USDT)</param>
+            <returns>Market statistics</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetCandles(System.String,System.String,System.Int32,System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Get candlestick data for a market
+            </summary>
+            <param name="symbol">Market symbol</param>
+            <param name="interval">Time interval (1m, 5m, 15m, 1h, 4h, 1d)</param>
+            <param name="limit">Number of candles to return (max 1000)</param>
+            <param name="startTime">Start time for historical data</param>
+            <param name="endTime">End time for historical data</param>
+            <returns>Candlestick data</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetTrades(System.String,System.Int32,System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Get recent trades for a market
+            </summary>
+            <param name="symbol">Market symbol</param>
+            <param name="limit">Number of trades to return (max 1000)</param>
+            <param name="startTime">Start time for historical trades</param>
+            <param name="endTime">End time for historical trades</param>
+            <returns>Recent trades</returns>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Controllers.MarketsController.GetOrderBook(System.String,System.Int32)">
+            <summary>
+            Get order book data for a market
+            </summary>
+            <param name="symbol">Market symbol</param>
+            <param name="depth">Order book depth (5, 10, 20, 50, 100, 500)</param>
+            <returns>Order book with bids and asks</returns>
+        </member>
+        <member name="T:OKX.Cosmos.Api.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:OKX.Cosmos.Api.Migrations.AddP0Features">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.AddP0Features.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.AddP0Features.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.AddP0Features.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:OKX.Cosmos.Api.Migrations.UpdateDatabase">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.UpdateDatabase.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.UpdateDatabase.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Migrations.UpdateDatabase.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:OKX.Cosmos.Api.Services.AuthService.CleanupExpiredTokensAsync(System.Threading.CancellationToken)">
+            <summary>
+            Clean up expired and revoked refresh tokens
+            </summary>
+        </member>
+        <member name="M:OKX.Cosmos.Api.Services.AuthService.RevokeAllUserTokensAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Revoke all refresh tokens for a user
+            </summary>
+        </member>
+        <member name="T:OKX.Cosmos.Api.Services.RefreshTokenCleanupService">
+            <summary>
+            Background service to cleanup expired refresh tokens
+            </summary>
+        </member>
+    </members>
+</doc>
