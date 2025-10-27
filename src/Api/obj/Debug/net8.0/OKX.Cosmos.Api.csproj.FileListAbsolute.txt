@@ -234,3 +234,4 @@ C:\duancanhan\src\Api\bin\Debug\net8.0\YamlDotNet.dll
 C:\duancanhan\src\Api\obj\Debug\net8.0\OKX.Cosmos.Api.xml
 C:\duancanhan\src\Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
 C:\duancanhan\src\Api\bin\Debug\net8.0\swagger.json
+C:\duancanhan\src\Api\obj\Debug\net8.0\OKX.Cosmos.Api.sourcelink.json

@@ -68,3 +68,22 @@ System.IO.IOException: Failed to bind to address http://127.0.0.1:5000: address 
    at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
 [2025-10-27 08:50:55.264 +07:00 INF] OKX.Cosmos.Api.Services.RefreshTokenCleanupService: Refresh token cleanup service is stopping
 [2025-10-27 08:50:55.264 +07:00 INF] OKX.Cosmos.Api.Services.AlertScannerHostedService: Alert Scanner Hosted Service stopped
+[2025-10-27 11:41:10.099 +07:00 INF] OKX.Cosmos.Shared.Data.CosmosDbContext: Applying database migrations...
+[2025-10-27 11:41:10.674 +07:00 WRN] Microsoft.EntityFrameworkCore.Model.Validation: Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+[2025-10-27 11:41:11.107 +07:00 INF] OKX.Cosmos.Shared.Data.CosmosDbContext: Database migrations applied successfully
+[2025-10-27 11:41:11.358 +07:00 INF] OKX.Cosmos.Api.Services.AlertScannerHostedService: Alert Scanner Hosted Service started
+[2025-10-27 11:41:11.664 +07:00 INF] OKX.Cosmos.Api.Services.RefreshTokenCleanupService: Refresh token cleanup service started
+[2025-10-27 11:41:11.867 +07:00 WRN] Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer: The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+[2025-10-27 11:41:11.874 +07:00 WRN] Microsoft.AspNetCore.Server.Kestrel: Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2025-10-27 11:42:11.072 +07:00 INF] OKX.Cosmos.Api.Controllers.AuthController: User admin@okx.com logged in successfully
+[2025-10-27 11:43:09.693 +07:00 INF] OKX.Cosmos.Api.Controllers.AuthController: User admin@okx.com logged in successfully
+[2025-10-27 17:51:41.803 +07:00 INF] OKX.Cosmos.Shared.Data.CosmosDbContext: Applying database migrations...
+[2025-10-27 17:51:42.771 +07:00 WRN] Microsoft.EntityFrameworkCore.Model.Validation: Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+[2025-10-27 17:51:43.297 +07:00 INF] OKX.Cosmos.Shared.Data.CosmosDbContext: Database migrations applied successfully
+[2025-10-27 17:51:43.815 +07:00 INF] OKX.Cosmos.Api.Services.AlertScannerHostedService: Alert Scanner Hosted Service started
+[2025-10-27 17:51:44.232 +07:00 INF] OKX.Cosmos.Api.Services.RefreshTokenCleanupService: Refresh token cleanup service started
+[2025-10-27 17:51:44.494 +07:00 INF] OKX.Cosmos.Api.Services.RefreshTokenCleanupService: Removing 1 excess refresh tokens for user 1
+[2025-10-27 17:51:44.597 +07:00 INF] OKX.Cosmos.Api.Services.RefreshTokenCleanupService: Cleaned up excess refresh tokens for 1 users
+[2025-10-27 17:51:44.685 +07:00 WRN] Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer: The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+[2025-10-27 17:51:44.691 +07:00 WRN] Microsoft.AspNetCore.Server.Kestrel: Overriding address(es) 'http://localhost:5000'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2025-10-27 17:52:50.655 +07:00 INF] OKX.Cosmos.Api.Controllers.AuthController: User admin@okx.com logged in successfully

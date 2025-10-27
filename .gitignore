@@ -1,0 +1,8 @@
+/src/Api/bin
+/src/Api/bin/Debug/net8.0
+/src/Api/bin/Debug
+/src/Api/obj
+/src/Shared/bin
+/src/Shared/obj
+/src/Tests/bin
+/src/Tests/obj

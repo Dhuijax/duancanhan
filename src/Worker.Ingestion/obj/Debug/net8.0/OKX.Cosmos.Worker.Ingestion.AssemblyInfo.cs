@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OKX.Cosmos.Worker.Ingestion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a67fa657cbe1354dfe961effdf8f11c75c64159e")]
 [assembly: System.Reflection.AssemblyProductAttribute("OKX.Cosmos.Worker.Ingestion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OKX.Cosmos.Worker.Ingestion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

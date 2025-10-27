@@ -10,3 +10,4 @@ C:\duancanhan\src\Shared\obj\Debug\net8.0\OKX.Cosmos.Shared.dll
 C:\duancanhan\src\Shared\obj\Debug\net8.0\refint\OKX.Cosmos.Shared.dll
 C:\duancanhan\src\Shared\obj\Debug\net8.0\OKX.Cosmos.Shared.pdb
 C:\duancanhan\src\Shared\obj\Debug\net8.0\ref\OKX.Cosmos.Shared.dll
+C:\duancanhan\src\Shared\obj\Debug\net8.0\OKX.Cosmos.Shared.sourcelink.json
