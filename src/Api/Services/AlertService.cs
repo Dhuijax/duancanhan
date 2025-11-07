@@ -65,7 +65,7 @@ public class AlertService : IAlertService
             Condition = request.Condition,
             TargetPrice = request.TargetPrice,
             PercentageChange = request.PercentageChange,
-            Message = request.Message,
+            Message = BuildAlertMessage(request.Message, request.Condition, request.TargetPrice, request.PercentageChange),
             Status = AlertStatus.Active,
             IsRepeating = request.IsRepeating,
             ExpiresAt = request.ExpiresAt,
@@ -103,7 +103,7 @@ public class AlertService : IAlertService
         alert.Condition = request.Condition;
         alert.TargetPrice = request.TargetPrice;
         alert.PercentageChange = request.PercentageChange;
-        alert.Message = request.Message;
+        alert.Message = BuildAlertMessage(request.Message, request.Condition, request.TargetPrice, request.PercentageChange);
         alert.Status = request.Status;
         alert.IsRepeating = request.IsRepeating;
         alert.ExpiresAt = request.ExpiresAt;
@@ -317,6 +317,24 @@ public class AlertService : IAlertService
                 Volume24h = alert.Market.MarketStats?.Volume24h,
                 IsActive = alert.Market.Status == "active"
             } : null
+        };
+    }
+
+    private static string BuildAlertMessage(string? rawMessage, AlertCondition condition, decimal targetPrice, decimal? percentageChange)
+    {
+        var message = rawMessage?.Trim();
+        if (!string.IsNullOrWhiteSpace(message)) return message!;
+
+        // Provide a sensible default message when none is supplied
+        return condition switch
+        {
+            AlertCondition.Above => $"Price above {targetPrice}",
+            AlertCondition.Below => $"Price below {targetPrice}",
+            AlertCondition.PriceChange => $"Price change target {targetPrice}",
+            AlertCondition.PercentageChange => percentageChange.HasValue
+                ? $"Price moves {percentageChange.Value}%"
+                : "Price percentage change",
+            _ => "Price alert"
         };
     }
 }

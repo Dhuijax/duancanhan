@@ -77,13 +77,13 @@ public class AlertScannerHostedService : BackgroundService
         }
     }
 
-    private async Task<IEnumerable<dynamic>> GetRecentlyTriggeredAlertsAsync(IAlertService alertService)
+    private Task<IEnumerable<dynamic>> GetRecentlyTriggeredAlertsAsync(IAlertService alertService)
     {
         // This is a simplified approach - in a real implementation, you might want to track
         // which alerts were just triggered in this scan cycle
         // For now, we'll return an empty list since the AlertService.ScanAndTriggerAlertsAsync
         // already handles the triggering logic
-        return new List<dynamic>();
+        return Task.FromResult<IEnumerable<dynamic>>(new List<dynamic>());
     }
 
     private async Task SendAlertNotificationAsync(dynamic alert, CancellationToken cancellationToken)

@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\OKX.Cosmos.Tests.props" />
-</Project>

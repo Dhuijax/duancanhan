@@ -191,7 +191,7 @@ public class AuthController : BaseApiController
     [Authorize]
     public async Task<ActionResult<ApiResponse<object>>> ValidateToken()
     {
-        return await ExecuteAsync(async () =>
+        return await ExecuteAsync(() =>
         {
             var userId = GetCurrentUserId();
             var username = GetCurrentUsername();
@@ -203,11 +203,12 @@ public class AuthController : BaseApiController
             
             _logger.LogInformation("Token validated for user {UserId}", userId);
             
-            return (object)new { 
+            var payload = (object)new { 
                 valid = true, 
                 userId = userId.Value,
                 username = username
             };
+            return Task.FromResult(payload);
         }, "Token validation failed");
     }
 

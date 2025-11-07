@@ -26,7 +26,25 @@ public class TestApplicationFactory<TProgram> : WebApplicationFactory<TProgram> 
                 ["Database:ConnectionString"] = "TestDatabase",
                 ["Database:EnableSensitiveDataLogging"] = "true",
                 ["Database:EnableDetailedErrors"] = "true",
-                ["ConnectionStrings:DefaultConnection"] = "TestDatabase"
+                ["ConnectionStrings:DefaultConnection"] = "TestDatabase",
+
+                // JWT settings required for authentication in integration tests
+                ["JwtSettings:SecretKey"] = "OKX_COSMOS_TEST_SECRET_KEY_MUST_BE_AT_LEAST_32_CHARS_LONG__",
+                ["JwtSettings:Issuer"] = "OKX.Cosmos.Api",
+                ["JwtSettings:Audience"] = "OKX.Cosmos.Client",
+                ["JwtSettings:AccessTokenExpirationMinutes"] = "15",
+                ["JwtSettings:RefreshTokenExpirationDays"] = "7",
+                ["JwtSettings:ClockSkewSeconds"] = "0",
+                ["JwtSettings:ValidateLifetime"] = "true",
+                ["JwtSettings:ValidateIssuer"] = "true",
+                ["JwtSettings:ValidateAudience"] = "true",
+                ["JwtSettings:ValidateIssuerSigningKey"] = "true",
+                ["JwtSettings:RequireHttpsMetadata"] = "false",
+                ["JwtSettings:SaveToken"] = "false",
+                ["JwtSettings:IncludeErrorDetails"] = "true",
+                ["JwtSettings:MaxRefreshTokensPerUser"] = "5",
+                ["JwtSettings:AutoCleanupExpiredTokens"] = "true",
+                ["JwtSettings:CleanupIntervalHours"] = "24"
             });
         });
 
@@ -113,13 +131,13 @@ public class TestApplicationFactory<TProgram> : WebApplicationFactory<TProgram> 
         
         Console.WriteLine("Starting to seed test data...");
 
-        // Seed test users
+        // Seed a baseline user that doesn't conflict with integration test usernames
         var testUser = new OKX.Cosmos.Shared.Models.User
         {
-            Username = "testuser",
-            Email = "test@example.com",
-            PasswordHash = BCrypt.Net.BCrypt.HashPassword("TestPassword123!"),
-            FirstName = "Test",
+            Username = "seeduser",
+            Email = "seed@example.com",
+            PasswordHash = BCrypt.Net.BCrypt.HashPassword("SeedPassword123!"),
+            FirstName = "Seed",
             LastName = "User",
             IsEmailVerified = true,
             IsActive = true,
